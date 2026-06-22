@@ -146,7 +146,7 @@ export function SiteHeader() {
               onClick={() => setOpen((v) => !v)}
               aria-label={open ? "Close menu" : "Open menu"}
               aria-expanded={open}
-              className="inline-flex size-11 items-center justify-center rounded-full border border-border bg-secondary text-foreground transition-colors duration-[var(--duration-fast)] ease-[var(--ease-premium)] hover:bg-accent"
+              className="inline-flex size-11 cursor-pointer items-center justify-center rounded-full border border-border bg-secondary text-foreground transition-colors duration-[var(--duration-fast)] ease-[var(--ease-premium)] hover:bg-accent"
             >
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
                 <motion.rect

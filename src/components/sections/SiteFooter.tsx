@@ -131,7 +131,7 @@ export function SiteFooter() {
           <button
             type="button"
             onClick={(e) => go(e, "#")}
-            className="group inline-flex items-center gap-2 text-sm font-semibold tracking-[0.14em] text-foreground uppercase"
+            className="group inline-flex cursor-pointer items-center gap-2 text-sm font-semibold tracking-[0.14em] text-foreground uppercase"
           >
             Back to top
             <span className="inline-flex size-8 items-center justify-center rounded-full border border-border transition-colors duration-[var(--duration-fast)] ease-[var(--ease-premium)] group-hover:bg-accent">
