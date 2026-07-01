@@ -22,14 +22,14 @@ const inter = Inter({
 export const metadata: Metadata = {
   metadataBase: new URL("https://example.com"),
   title: {
-    default: "Vesper — Creative Studio for Brands That Move",
-    template: "%s — Vesper",
+    default: "Vesper: Creative Studio for Brands That Move",
+    template: "%s | Vesper",
   },
   description:
     "Vesper is a design & motion studio building bold identities, immersive websites, and films for companies that refuse to blend in.",
   openGraph: {
     type: "website",
-    title: "Vesper — Creative Studio for Brands That Move",
+    title: "Vesper: Creative Studio for Brands That Move",
     description: "Design, motion & brand for companies that refuse to blend in.",
     siteName: "Vesper",
   },

@@ -4,7 +4,6 @@ import { useEffect, useRef } from "react";
 import { useScrollReveal } from "@/hooks/useScrollReveal";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import {
-  logos,
   testimonials,
   testimonialsIntro,
 } from "@/lib/data/testimonials";
@@ -135,19 +134,6 @@ export function Testimonials() {
         </div>
       </div>
 
-      {/* Logo marquee */}
-      <div className="overflow-hidden border-t border-border py-10 [mask-image:linear-gradient(to_right,transparent,black_12%,black_88%,transparent)]">
-        <div className="flex w-max animate-marquee gap-16 pr-16">
-          {[...logos, ...logos].map((logo, i) => (
-            <span
-              key={i}
-              className="font-display text-2xl font-semibold tracking-tight whitespace-nowrap text-foreground/35"
-            >
-              {logo}
-            </span>
-          ))}
-        </div>
-      </div>
     </section>
   );
 }

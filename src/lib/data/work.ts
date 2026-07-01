@@ -4,7 +4,7 @@ export const workIntro: SectionIntro = {
   eyebrow: "Selected work",
   title: "Recent projects.",
   intro:
-    "A short cut of what we've shipped lately — identity, film, and product for brands across categories.",
+    "A short cut of what we've shipped lately: identity, film, and product for brands across categories.",
 };
 
 // To use real thumbnails: drop images in /public/images and set each entry's

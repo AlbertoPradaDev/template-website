@@ -2,7 +2,7 @@ import type { SectionIntro, Service } from "@/types/content";
 
 export const servicesIntro: SectionIntro = {
   eyebrow: "What we do",
-  title: "A studio built for the whole arc — from idea to launch.",
+  title: "A studio built for the whole arc, from idea to launch.",
   intro:
     "Four disciplines, one team. We move from strategy to pixels to film without the handoffs that dull the work.",
 };

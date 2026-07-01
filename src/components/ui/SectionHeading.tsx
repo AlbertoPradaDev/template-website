@@ -2,9 +2,9 @@ import { cn } from "@/lib/utils";
 import type { SectionIntro } from "@/types/content";
 
 /**
- * Section heading: a brand-ticked uppercase eyebrow, a display title, and an
- * optional intro. Parts are marked `data-reveal` so the parent section's
- * useScrollReveal animates them in. Presentational only (no client code).
+ * Section heading: an uppercase eyebrow, a display title, and an optional intro.
+ * Parts are marked `data-reveal` so the parent section's useScrollReveal animates
+ * them in. Presentational only (no client code).
  */
 export function SectionHeading({
   eyebrow,
@@ -23,12 +23,8 @@ export function SectionHeading({
     >
       <span
         data-reveal
-        className={cn(
-          "flex items-center gap-3 text-xs font-semibold tracking-[0.22em] text-muted-foreground uppercase",
-          align === "center" && "justify-center",
-        )}
+        className="text-xs font-semibold tracking-[0.22em] text-muted-foreground uppercase"
       >
-        <span className="h-px w-8 bg-brand" />
         {eyebrow}
       </span>
 

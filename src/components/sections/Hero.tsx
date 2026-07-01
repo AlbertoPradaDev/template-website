@@ -48,14 +48,6 @@ export function Hero() {
           0.55,
         );
 
-        const cue = scope.current!.querySelector("[data-cue-line]");
-        if (cue) {
-          gsap.fromTo(
-            cue,
-            { scaleY: 0, transformOrigin: "top center" },
-            { scaleY: 1, duration: 1.4, ease: "power1.inOut", repeat: -1, yoyo: true },
-          );
-        }
       });
     },
     { scope },
@@ -134,18 +126,6 @@ export function Hero() {
         </div>
       </div>
 
-      {/* Scroll cue */}
-      <div
-        data-reveal
-        className="pointer-events-none absolute bottom-6 left-1/2 z-10 flex -translate-x-1/2 flex-col items-center gap-2"
-      >
-        <span className="text-[0.66rem] font-semibold tracking-[0.22em] text-muted-foreground uppercase">
-          Scroll
-        </span>
-        <span className="block h-10 w-px overflow-hidden bg-border">
-          <span data-cue-line className="block h-full w-full bg-brand" />
-        </span>
-      </div>
     </section>
   );
 }

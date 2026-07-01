@@ -26,13 +26,3 @@ export const testimonials: Testimonial[] = [
   },
 ];
 
-/** Wordmark-style client names for the marquee. */
-export const logos: string[] = [
-  "Northwind",
-  "Lumen",
-  "Arcadia",
-  "Foundry",
-  "Vela",
-  "Monolith",
-  "Atlas",
-];
