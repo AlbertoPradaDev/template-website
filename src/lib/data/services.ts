@@ -1,31 +1,30 @@
 import type { SectionIntro, Service } from "@/types/content";
 
 export const servicesIntro: SectionIntro = {
-  eyebrow: "What we do",
-  title: "A studio built for the whole arc, from idea to launch.",
+  title: "One house, dressing every part of your life.",
   intro:
-    "Four disciplines, one team. We move from strategy to pixels to film without the handoffs that dull the work.",
+    "Four lines, one atelier. From daily staples to occasion tailoring, each piece is cut and finished from fabrics chosen to last.",
 };
 
 export const services: Service[] = [
   {
-    title: "Brand Identity",
+    title: "Ready-to-Wear",
     description:
-      "Names, logotypes, and visual systems built to last and to scale across every surface.",
+      "Seasonless staples cut for real movement, in natural fabrics that only soften with wear.",
   },
   {
-    title: "Web & Product",
+    title: "Tailoring",
     description:
-      "Editorial sites and product interfaces engineered for speed, clarity, and feel.",
+      "Sharp, considered suiting and outerwear, built to a fit that holds its line for years.",
   },
   {
-    title: "Motion & Film",
+    title: "Knitwear",
     description:
-      "Title sequences, launch films, and 3D that make people stop scrolling.",
+      "Merino, cashmere, and cotton knits spun to keep their shape wash after wash.",
   },
   {
-    title: "Art Direction",
+    title: "Made to Measure",
     description:
-      "Campaign worlds, photography, and the small details that make them sell.",
+      "A private fitting and a garment cut to you — your measurements, your cloth, your details.",
   },
 ];

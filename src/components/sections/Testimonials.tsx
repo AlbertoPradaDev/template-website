@@ -58,7 +58,7 @@ export function Testimonials() {
     <section
       id="testimonials"
       ref={scope}
-      className="border-y border-border bg-card/30"
+      className="border-y border-border bg-card"
     >
       <div className="mx-auto max-w-7xl px-6 pt-24 sm:pt-28 md:pt-32 lg:px-10">
         <SectionHeading {...testimonialsIntro} />

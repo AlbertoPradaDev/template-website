@@ -86,9 +86,6 @@ export function CinematicShowcase() {
             data-caption
             className="absolute inset-x-0 bottom-0 mx-auto flex max-w-7xl flex-col gap-2 px-6 pb-12 text-white lg:px-10"
           >
-            <span className="text-xs font-semibold tracking-[0.22em] text-white/70 uppercase">
-              {showcase.eyebrow}
-            </span>
             <p className="font-display text-3xl font-semibold tracking-tight md:text-5xl">
               {showcase.caption}
             </p>

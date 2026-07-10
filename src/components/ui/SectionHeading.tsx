@@ -2,12 +2,11 @@ import { cn } from "@/lib/utils";
 import type { SectionIntro } from "@/types/content";
 
 /**
- * Section heading: an uppercase eyebrow, a display title, and an optional intro.
- * Parts are marked `data-reveal` so the parent section's useScrollReveal animates
- * them in. Presentational only (no client code).
+ * Section heading: a display title and an optional intro. Parts are marked
+ * `data-reveal` so the parent section's useScrollReveal animates them in.
+ * Presentational only (no client code).
  */
 export function SectionHeading({
-  eyebrow,
   title,
   intro,
   align = "left",
@@ -21,16 +20,9 @@ export function SectionHeading({
         className,
       )}
     >
-      <span
-        data-reveal
-        className="text-xs font-semibold tracking-[0.22em] text-muted-foreground uppercase"
-      >
-        {eyebrow}
-      </span>
-
       <h2
         data-reveal
-        className="mt-6 max-w-[20ch] font-display text-[clamp(2rem,4.5vw,3.5rem)] leading-[1.02] font-semibold tracking-[-0.02em]"
+        className="max-w-[20ch] font-display text-[clamp(2rem,4.5vw,3.5rem)] leading-[1.02] font-semibold tracking-[-0.02em]"
       >
         {title}
       </h2>

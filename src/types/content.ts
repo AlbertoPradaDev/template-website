@@ -40,9 +40,8 @@ export interface SiteConfig {
   email: string;
 }
 
-/** Reusable section heading (eyebrow + title + optional intro). */
+/** Reusable section heading (title + optional intro). */
 export interface SectionIntro {
-  eyebrow: string;
   title: string;
   intro?: string;
 }
@@ -78,8 +77,6 @@ export interface ShowcaseContent {
   /** Image shown from md up (landscape). */
   imageDesktop: string;
   alt: string;
-  /** Small uppercase label over the revealed image. */
-  eyebrow: string;
   /** One-line caption shown as the image finishes revealing. */
   caption: string;
 }

@@ -7,19 +7,19 @@ import type { HeroContent } from "@/types/content";
  */
 export const hero: HeroContent = {
   headline: [
-    { text: "We craft" },
-    { text: "cinematic", accent: true },
-    { text: "brand experiences." },
+    { text: "Everyday" },
+    { text: "essentials,", accent: true },
+    { text: "made to last." },
   ],
   description:
-    "Vesper is a design & motion studio building bold identities, immersive websites, and films for companies that refuse to blend in.",
-  primaryCta: { label: "Start a project", href: "#contact" },
-  secondaryCta: { label: "View our work", href: "#work" },
+    "Vesper is a modern fashion house crafting considered, ready-to-wear clothing from responsibly sourced fabrics — designed to live in your wardrobe for years, not seasons.",
+  primaryCta: { label: "Book an appointment", href: "#contact" },
+  secondaryCta: { label: "View the collection", href: "#work" },
   stats: [
-    { value: "10+", label: "Years in the craft" },
-    { value: "120", label: "Projects shipped" },
-    { value: "27", label: "Industry awards" },
+    { value: "12", label: "Years of tailoring" },
+    { value: "90+", label: "Pieces each season" },
+    { value: "40", label: "Stockists worldwide" },
   ],
-  trustedByLabel: "Trusted by teams at",
-  trustedBy: ["Northwind", "Lumen", "Arcadia", "Foundry", "Vela"],
+  trustedByLabel: "As seen in",
+  trustedBy: ["Vogue", "Elle", "GQ", "Harper's", "Dazed"],
 };

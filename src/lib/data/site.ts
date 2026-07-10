@@ -6,18 +6,18 @@ import type { SiteConfig } from "@/types/content";
  */
 export const site: SiteConfig = {
   name: "Vesper",
-  tagline: "Creative studio",
+  tagline: "Fashion house",
   nav: [
-    { label: "Work", href: "#work" },
-    { label: "Services", href: "#services" },
-    { label: "Studio", href: "#testimonials" },
+    { label: "Collections", href: "#work" },
+    { label: "The Atelier", href: "#services" },
+    { label: "Press", href: "#testimonials" },
     { label: "Contact", href: "#contact" },
   ],
-  cta: { label: "Start a project", href: "#contact" },
+  cta: { label: "Book an appointment", href: "#contact" },
   socials: [
     { label: "Instagram", href: "https://instagram.com" },
-    { label: "Behance", href: "https://behance.net" },
-    { label: "LinkedIn", href: "https://linkedin.com" },
+    { label: "Pinterest", href: "https://pinterest.com" },
+    { label: "TikTok", href: "https://tiktok.com" },
   ],
-  email: "hello@vesper.studio",
+  email: "atelier@vesper.com",
 };

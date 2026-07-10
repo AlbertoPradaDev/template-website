@@ -7,7 +7,6 @@ import type { ShowcaseContent } from "@/types/content";
 export const showcase: ShowcaseContent = {
   imageMobile: "/images/hero-sm.png",
   imageDesktop: "/images/hero-lg.png",
-  alt: "Selected work by Vesper",
-  eyebrow: "Selected work",
-  caption: "Crafted frame by frame.",
+  alt: "The Vesper Autumn / Winter collection",
+  caption: "Cut, stitched, and finished by hand.",
 };

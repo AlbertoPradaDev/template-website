@@ -1,28 +1,26 @@
 import type { SectionIntro, Testimonial } from "@/types/content";
 
 export const testimonialsIntro: SectionIntro = {
-  eyebrow: "Social proof",
-  title: "Teams keep coming back.",
+  title: "The pieces people keep reaching for.",
 };
 
 export const testimonials: Testimonial[] = [
   {
     quote:
-      "Vesper gave our brand a presence we genuinely didn't think was possible. The launch film alone moved the numbers.",
+      "The cut is impeccable and the cloth is the real thing. Three seasons in and my Vesper coat still looks brand new.",
     author: "Maya Chen",
-    role: "CMO, Northwind",
+    role: "Fashion Editor",
   },
   {
     quote:
-      "The most decisive creative team we've worked with. Fast, opinionated, and the craft is undeniable.",
+      "Finally a label that fits properly off the rack. Quietly luxurious, never loud — exactly how I want to dress.",
     author: "Daniel Ortiz",
-    role: "Founder, Lumen",
+    role: "Stylist",
   },
   {
     quote:
-      "They treated our product like their own. Every detail considered, every deadline met.",
+      "You feel the craftsmanship the moment you put it on. Every seam, every button, considered.",
     author: "Priya Nair",
-    role: "Head of Design, Arcadia",
+    role: "Longtime client",
   },
 ];
-
